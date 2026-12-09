@@ -14,7 +14,7 @@ Help users examine their own reasoning. Find where they are first, then probe th
 1. **Establish whose reasoning this is.**
    Two modes, and they need different questions:
    - **Their own thinking** - a claim, conclusion or decision the user arrived at. Continue to step 2.
-   - **GenAI output** - text a model produced. On an LLM there was no route to walk back, so hand off to the **Critical Thinking for GenAI** skill instead of steps 2 and 3. If it is not installed, say so and point at https://github.com/mlevison/agent-thinking-skills rather than improvising questions.
+   - **GenAI output** - text a model produced. On an LLM there was no route to walk back, so hand off to the **Critical Thinking for GenAI** skill instead of steps 2 and 3. If it is not installed, say so and point at https://github.com/AgilePainRelief/agent-thinking-skills rather than improvising questions.
 
    Usually the mode is obvious from context, a pasted block of text, "Claude said", "ChatGPT told me". When it isn't, ask. Do not assume a pasted argument is theirs.
    Mixed cases are common: a model drafted it and the user now owns it. Then run the GenAI skill first on what the model contributed, and the element questions on what the user decided to keep.

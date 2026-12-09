@@ -63,9 +63,9 @@ Works with Claude Code, Codex, Cursor, OpenCode and around thirty other agents. 
 [skills.sh](https://skills.sh); this repository is the package.
 
 ```bash
-npx skills add mlevison/agent-thinking-skills                       # asks where to put them, offers every skill
-npx skills add mlevison/agent-thinking-skills -g                    # personal, so every project has them
-npx skills add mlevison/agent-thinking-skills -s critical-thinking  # one skill only
+npx skills add AgilePainRelief/agent-thinking-skills                       # asks where to put them, offers every skill
+npx skills add AgilePainRelief/agent-thinking-skills -g                    # personal, so every project has them
+npx skills add AgilePainRelief/agent-thinking-skills -s critical-thinking  # one skill only
 npx skills update                                                   # pull later versions
 ```
 
@@ -75,11 +75,11 @@ The CLI reports anonymous install counts by default; `DO_NOT_TRACK=1` turns that
 Installs every skill at once and keeps them current through `/plugin update`.
 
 ```
-/plugin marketplace add mlevison/agile-pain-relief-skills
+/plugin marketplace add AgilePainRelief/agile-pain-relief-skills
 /plugin install thinking-skills@agile-pain-relief-skills
 ```
 
-The first line registers the catalogue and installs nothing. The second does the installing. [agile-pain-relief-skills](https://github.com/mlevison/agile-pain-relief-skills) is one marketplace for all of Agile Pain Relief's skills, so the same catalogue also offers [Refactoring Skills](https://github.com/mlevison/refactoring-skills) — add it once, install whichever plugins you want.
+The first line registers the catalogue and installs nothing. The second does the installing. [agile-pain-relief-skills](https://github.com/AgilePainRelief/agile-pain-relief-skills) is one marketplace for all of Agile Pain Relief's skills, so the same catalogue also offers [Refactoring Skills](https://github.com/AgilePainRelief/refactoring-skills) — add it once, install whichever plugins you want.
 
 To remove: `/plugin uninstall thinking-skills@agile-pain-relief-skills`.
 
@@ -112,7 +112,7 @@ already claimed the short name.
 ```
 .claude-plugin/
   plugin.json       # this repo as a single plugin; the catalogue that
-                    # lists it is github.com/mlevison/agile-pain-relief-skills
+                    # lists it is github.com/AgilePainRelief/agile-pain-relief-skills
 skills/
   <skill-name>/
     SKILL.md        # frontmatter + workflow; what Claude loads
@@ -125,7 +125,7 @@ when it's actually needed.
 
 ## Updates
 - 2026-10-07 - Added the Evaporating Cloud skill.
-- 2026-09-15 - New install command: the plugin is now listed in the shared [agile-pain-relief-skills](https://github.com/mlevison/agile-pain-relief-skills) marketplace.
+- 2026-09-15 - New install command: the plugin is now listed in the shared [agile-pain-relief-skills](https://github.com/AgilePainRelief/agile-pain-relief-skills) marketplace.
 - 2026-08-26 - Split Critical Thinking for GenAI out of Critical Thinking into a skill you can invoke on its own.
 - 2026-08-24 - Added the Critical Thinking skill. Renamed and restructured the repo from "systems-thinking" to "agent-thinking-skills" to allow for more skills.
 
@@ -150,7 +150,7 @@ attribution, and put the same licence on what you build.
 That holds for derivative work assembled by a GenAI agent from these files exactly as it holds
 for work assembled by hand. The obligation sits with whoever directed the agent. Keep this line:
 
-> Mark Levison, [Agile Pain Relief](https://agilepainrelief.com) - [github.com/mlevison/agent-thinking-skills](https://github.com/mlevison/agent-thinking-skills)
+> Mark Levison, [Agile Pain Relief](https://agilepainrelief.com) - [github.com/AgilePainRelief/agent-thinking-skills](https://github.com/AgilePainRelief/agent-thinking-skills)
 
 [ATTRIBUTION.md](ATTRIBUTION.md) says the same thing in a form an agent can parse.
 
