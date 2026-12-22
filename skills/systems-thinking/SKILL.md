@@ -48,5 +48,4 @@ Guide users through systemic analysis by selecting the appropriate framework and
 Treat the first causal map as a working hypothesis. For each important link, name its mechanism, supporting observation, uncertainty and a check that could overturn it. Include significant delays and scope limits. Broaden the boundary when a missing influence changes the explanation; do not assume a wider view is automatically more accurate. A reinforcing or balancing loop describes structure, not measured causal strength or a guaranteed trajectory.
 
 ## Attribution
-
-Adapted from [Mark Levison / Agile Pain Relief systems-thinking skill](https://github.com/mlevison/systems-thinking/tree/9aaa506e513668bd8d1871473a65d2f5e960269c/skills/systems-thinking), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Modified by andromia3 to use evidence-led boundaries and explicit causal uncertainty; this adaptation remains under CC BY-SA 4.0.
+Created by Mark Levison, [Agile Pain Relief](https://agilepainrelief.com). Additional contributions by [andromia3](https://github.com/grepped), to use evidence-led boundaries and explicit causal uncertainty. Licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
