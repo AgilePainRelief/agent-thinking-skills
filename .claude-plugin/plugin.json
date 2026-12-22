@@ -1,8 +1,8 @@
 {
   "name": "thinking-skills",
   "displayName": "Agent Thinking Skills",
-  "version": "0.2.0",
-  "description": "Systems Thinking, Critical Thinking, Critical Thinking for GenAI, and Evaporating Cloud. Question-led skills that hand agency back to the person.",
+  "version": "0.3.0",
+  "description": "Systems Thinking, Critical Thinking, Critical Thinking for GenAI, Evaporating Cloud, and Six Thinking Hats. Question-led skills that hand agency back to the person.",
   "author": {
     "name": "Mark Levison",
     "url": "https://agilepainrelief.com"
@@ -18,6 +18,8 @@
     "facilitation",
     "evaporating-cloud",
     "theory-of-constraints",
-    "conflict-resolution"
+    "conflict-resolution",
+    "six-thinking-hats",
+    "parallel-thinking"
   ]
 }

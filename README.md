@@ -12,6 +12,7 @@ In addition, these skills are intended to flag potential weaknesses that are inh
 | [Critical Thinking](skills/critical-thinking/) | Claims, conclusions and decisions that need testing before you act. Paul and Elder's eight Elements of Reasoning and nine Intellectual Standards, asked as questions - starting from wherever your thinking already is. |
 | [Critical Thinking for GenAI](skills/critical-thinking-genai/) | Text a model produced, where asking the model to explain itself doesn't work because it has no reasoning to retrace. Eleven probes that test the output itself. |
 | [Evaporating Cloud](skills/evaporating-cloud/) | Two reasonable choices that conflict. Draws Goldratt's Evaporating Cloud to surface the assumptions behind each side. Probes for an action that meets both needs instead of splitting the difference. |
+| [Six Thinking Hats](skills/six-thinking-hats/) | Decisions and meetings that go around and around in circles. Edward de Bono's Six Thinking Hats challenges a group or individual to focus on one hat/question before moving on to the next. |
 
 ## What To Ask
 **Systems Thinking - causes upstream, consequences downstream**
@@ -43,6 +44,13 @@ State the two options, or the argument
 - Every planning session ends in the same fight over features versus technical debt
 - Part of me wants to save for a trip, part of me wants to eat out more
 - Two teams each need the same specialist full-time
+
+**Six Thinking Hats - one hat/question at a time**
+State the decision, or the problem
+- I have an answer to a problem and I want to question it
+- I keep going around in circles on a decision
+- Our new ideas get criticized before they've been completely aired
+- We frequently take the same perspective
 
 ## Roadmap
 - **Cynefin** - complexity/uncertainty classification, as an additional framework within Systems Thinking.
@@ -101,7 +109,7 @@ Anthropic's guide: https://support.claude.com/en/articles/12512180-using-skills-
 ## Invoking a Skill
 Two ways, and you get both by default:
 
-- **Type the slash command** - `/critical-thinking`, `/systems-thinking`, `/critical-thinking-genai`, `/evaporating-cloud`. In Claude Code a skill directory named `x` creates `/x`, so the directory name is the command.
+- **Type the slash command** - `/critical-thinking`, `/systems-thinking`, `/critical-thinking-genai`, `/evaporating-cloud`, `/six-thinking-hats`. In Claude Code a skill directory named `x` creates `/x`, so the directory name is the command.
 - **Say something that matches** - each skill lists its trigger phrases, and Claude reaches for the skill when one turns up.
 
 Installed as a plugin, each skill also answers to a namespaced command,
@@ -117,13 +125,14 @@ skills/
   <skill-name>/
     SKILL.md        # frontmatter + workflow; what Claude loads
     README.md       # the human-facing explanation
-    references/     # frameworks and detail, loaded on demand
+    references/     # optional: frameworks and detail, loaded on demand
 ```
 
 `SKILL.md` stays short on purpose. Anything long lives in `references/` so it's only read
 when it's actually needed.
 
 ## Updates
+- 2026-12-22 - Added the Six Thinking Hats skill.
 - 2026-10-07 - Added the Evaporating Cloud skill.
 - 2026-09-15 - New install command: the plugin is now listed in the shared [agile-pain-relief-skills](https://github.com/AgilePainRelief/agile-pain-relief-skills) marketplace.
 - 2026-08-26 - Split Critical Thinking for GenAI out of Critical Thinking into a skill you can invoke on its own.

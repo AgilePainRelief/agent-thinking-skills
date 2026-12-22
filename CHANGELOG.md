@@ -1,6 +1,10 @@
 # Changelog
 Notable changes to this project, following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.0] - 2026-12-22
+### Added
+- Six Thinking Hats skill: brings structure to decisions and meetings that go around in circles, challenging a group or individual to focus on one hat/question before moving on to the next.
+
 ## [0.2.0] - 2026-10-07
 ### Added
 - Evaporating Cloud skill: draws Goldratt's conflict cloud, surfaces the assumptions under each arrow, and tests an injection that meets both needs without a compromise.
