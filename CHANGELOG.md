@@ -8,6 +8,7 @@ Notable changes to this project, following [Keep a Changelog](https://keepachang
 ### Changed
 - Critical Thinking: when a position rests on three or more things, closes with a drawing that marks each one as checked or believed.
 - Mermaid diagrams in Systems Thinking, Critical Thinking and Evaporating Cloud now set their own theme.
+- All four skills that draw offer to save the finished Mermaid diagram to a file the user chooses.
 
 ## [0.3.0] - 2026-12-22
 ### Added

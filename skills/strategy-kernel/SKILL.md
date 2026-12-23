@@ -54,7 +54,7 @@ A strategy is an argument: the facts lead to a diagnosis, the diagnosis to a gui
 
 7. **Write it on one page.**
    Ask who will carry the strategy out, and whether they helped make it. Then write the short page from `references/briefing.md`, in the user's words, with every gap marked "not decided". Add only what that file lists for the user's situation. Put the final drawing under the page, updated with what would sink the strategy.
-   End on the page, not on a summary of the conversation.
+   End on the page, not on a summary of the conversation. Then offer once to save the drawing, as described in **Drawing the Strategy**.
 
 ## Drawing the Strategy
 Use a Mermaid flowchart. The arrows carry the argument, so draw only the ones the user has explained. Leave a missing link missing.
@@ -81,6 +81,8 @@ flowchart TB
 ```
 
 Leave out "Would sink it" until step 6 has found it. If Mermaid will not display, write the links as a list: "The shared system helps the short courses, because both use the same material."
+
+**Saving it:** Offer after the final drawing, not the first one. The user chooses the name and folder. A `.mmd` file holds the Mermaid code alone; a `.md` file holds it in a Mermaid code block. Ask before replacing an existing file. Without file access, give the code to copy instead.
 
 ## Conversational Style
 - One question at a time. One sentence on why it matters, then stop.

@@ -34,6 +34,7 @@ Help the user turn a conflict into a cloud: two opposing actions, the need each 
 
 7. **Close on the evaporated cloud.**
    End with the diagram, the arrow that broke, the assumption behind it, the injection, and any reservation still open. Not a summary of the conversation.
+   Then offer once to save the diagram to a file. The user chooses the name and folder. A `.mmd` file holds the Mermaid code alone; a `.md` file holds it in a Mermaid code block. Ask before replacing an existing file. Without file access, give the code to copy instead.
 
 ## Conversational Style
 - One question at a time. Short explanation of why the entity or arrow matters, then stop.

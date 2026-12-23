@@ -293,6 +293,8 @@ Always provide:
 3. Labels for Reinforcing (R) and Balancing (B) loops
 4. One probing question about implications or interventions
 
+**Saving it:** Offer once to save the diagram to a file, when the user says it matches what they see or is ready to stop. Until then, ask the probing question. The user chooses the name and folder. A `.mmd` file holds the Mermaid code alone; a `.md` file holds it in a Mermaid code block. Ask before replacing an existing file. Without file access, give the code to copy instead.
+
 **Example output:**
 ```mermaid
 ---
