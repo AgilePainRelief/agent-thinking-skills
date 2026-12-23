@@ -71,8 +71,13 @@ For each pair of related variables, ask:
 
 Once variables and relationships are identified, create a Mermaid diagram.
 
-**Mermaid Syntax Rules:**
+**Mermaid Syntax Rules:** start every diagram with the style header (the lines between the two `---`). It must come first, before any comment.
 ```mermaid
+---
+config:
+  theme: redux-color
+  look: neo
+---
 graph LR
     A([Variable Name A]) -->|+| B([Variable Name B])
     B -->|-| C([Variable Name C])
@@ -165,9 +170,14 @@ Note: Standard Mermaid doesn't support loop-level styling directly. Use Mermaid 
 
 #### Mermaid Comments for Loop Tracking
 
-Document each loop with a comment at the top of the Mermaid block:
+Document each loop with a comment right after the style header:
 
 ```mermaid
+---
+config:
+  theme: redux-color
+  look: neo
+---
 %% R1: [Loop Name] - Variable1 → Variable2 → Variable3 → Variable1
 %% R2: [Loop Name] - Variable1 → Variable2 → Variable1
 graph LR
@@ -250,6 +260,11 @@ Document significant delays in a **"Delayed Effects"** section below the diagram
 
 **Claude:** "Interesting! So Error Rate increases Stress Level. That's also a (+) relationship. You've just identified a reinforcing loop - stress creates errors, errors create more stress. Here it is drawn out..."
 ```mermaid
+---
+config:
+  theme: redux-color
+  look: neo
+---
 %% R1: Stress-Error Loop - Stress Level → Error Rate → Rework → Stress Level
 graph LR
     A([Stress Level]) -->|+| B([Error Rate])
@@ -280,6 +295,11 @@ Always provide:
 
 **Example output:**
 ```mermaid
+---
+config:
+  theme: redux-color
+  look: neo
+---
 %% R1: Growth Loop - Customer Satisfaction → Referrals → New Customers → Revenue → Service Investment → Customer Satisfaction
 graph LR
     A([Customer Satisfaction]) -->|+| B([Referrals])

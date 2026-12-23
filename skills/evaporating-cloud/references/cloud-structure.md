@@ -31,6 +31,11 @@ A reading that sounds forced ("in order to hire well, we must skip the procedure
 Use a Mermaid flowchart laid out right to left, so A sits on the left as in Goldratt's convention:
 
 ```mermaid
+---
+config:
+  theme: redux-color
+  look: neo
+---
 flowchart RL
     X["⚠️ Conflict"] -.-> D["D: action"]
     X -.-> D2["D': opposing action"]

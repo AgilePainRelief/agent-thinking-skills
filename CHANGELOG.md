@@ -1,6 +1,14 @@
 # Changelog
 Notable changes to this project, following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.1] - 2026-12-23
+### Added
+- Strategy Kernel skill (early draft): finds the real challenge, then builds a strategy to deal with it, using Richard Rumelt's diagnosis, guiding policy and coherent actions. Ends with the strategy on one page.
+
+### Changed
+- Critical Thinking: when a position rests on three or more things, closes with a drawing that marks each one as checked or believed.
+- Mermaid diagrams in Systems Thinking, Critical Thinking and Evaporating Cloud now set their own theme.
+
 ## [0.3.0] - 2026-12-22
 ### Added
 - Six Thinking Hats skill: brings structure to decisions and meetings that go around in circles, challenging a group or individual to focus on one hat/question before moving on to the next.

@@ -13,6 +13,7 @@ In addition, these skills are intended to flag potential weaknesses that are inh
 | [Critical Thinking for GenAI](skills/critical-thinking-genai/) | Text a model produced, where asking the model to explain itself doesn't work because it has no reasoning to retrace. Eleven probes that test the output itself. |
 | [Evaporating Cloud](skills/evaporating-cloud/) | Two reasonable choices that conflict. Draws Goldratt's Evaporating Cloud to surface the assumptions behind each side. Probes for an action that meets both needs instead of splitting the difference. |
 | [Six Thinking Hats](skills/six-thinking-hats/) | Decisions and meetings that go around and around in circles. Edward de Bono's Six Thinking Hats challenges a group or individual to focus on one hat/question before moving on to the next. |
+| [Strategy Kernel](skills/strategy-kernel/) (early draft) | Goals that need a strategy, or a strategic plan that needs checking. Uses Richard Rumelt's kernel to name the real challenge, choose an approach, and pick a few actions that support each other. |
 
 ## What To Ask
 **Systems Thinking - causes upstream, consequences downstream**
