@@ -45,6 +45,11 @@ The skill doesn't ask "was your earlier answer right?" It asks for the strongest
 
 **Trigger phrases:** "is this AI answer any good", "did it make this up", "check what ChatGPT told me", "can I trust this", "verify this AI output", "hallucination"
 
+## When Not to Use It
+- **An Original Source Would Answer.** Reading original source material is faster and more reliable.
+
+If you're not sure, ask what happens if the output is wrong.
+
 ## What It Won't Do
 It won't confirm the output by asking another model. That is another generator, not a source.
 

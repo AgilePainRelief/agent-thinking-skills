@@ -4,7 +4,7 @@ description: Resolve a conflict between two actions by drawing Goldratt's Evapor
 license: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 metadata:
   author: agilepainrelief.com
-  version: '0.1'
+  version: '0.1.1'
 ---
 
 # Evaporating Cloud
@@ -13,10 +13,12 @@ Help the user turn a conflict into a cloud: two opposing actions, the need each 
 ## Workflow
 1. **Confirm it is a conflict.**
    A cloud needs two actions that cannot both be taken. Ask what the pressure is to do, and what the pressure is to do instead. A problem that keeps recurring with no clear either/or belongs to **Systems Thinking**; a single claim to test belongs to **Critical Thinking**. Say which and offer the handoff.
+   No cloud is needed when both actions can be taken, together or one after the other, or when the choice is cheap to undo and either side could live with trying one. Say so once, name the better option, and let the user decide. If they want to go on, go on in full.
    Establish the user's position: a party to the conflict (the *initiator*), a third party mediating, or someone torn between two impulses (intra-personal). Each shapes steps 2 to 4.
 
 2. **Build the cloud one entity at a time.**
    Order: D and D' (the opposing actions, easiest to name), then B (the need behind D), then C (the need behind D'), then A (the objective both needs serve). One question per entity, then wait. Check each answer against the entity tests in `references/cloud-structure.md` before moving on; a need phrased as an action is the most common slip.
+   When no real need turns up behind one of the actions, there is no conflict to evaporate. Say so, and ask whether the other action can simply go ahead.
    When the initiator writes the other party's side, treat C and D' as a hypothesis until that party confirms them.
 
 3. **Read the cloud aloud.**

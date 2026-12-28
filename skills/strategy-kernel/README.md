@@ -54,6 +54,10 @@ If you work alone, or your team built the strategy together, that page is enough
 
 **Trigger phrases:** "strategy kernel", "good strategy bad strategy", "Rumelt", "what should our strategy be", "is this a strategy or a wish list", "review our strategic plan", "strategy briefing", "backbrief"
 
+## When Not to Use It
+- **You already have a strategy, and only the tasks are missing.** If you can name the challenge, the approach and what it rules out, write the task list.
+- **It's one choice, and it's cheap to undo.** Try it and see what happens.
+
 ## Where It Falls Down
 - **One person's view.** A strategy for a group needs the people closest to the work. The skill asks who is missing.
 - **No proof.** A diagnosis is a judgement. The skill tests it against another one, but only events will show whether it was right.

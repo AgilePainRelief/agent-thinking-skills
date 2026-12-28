@@ -52,6 +52,11 @@ With a group:
 
 **Trigger phrases:** "six thinking hats", "thinking hats", "de Bono", "parallel thinking", "black hat this", "look at this from every angle"
 
+## When Not to Use It
+- **One fact would enough.** Find the fact first.
+- **The decision is already made.** 
+- **The group isn't open.** Have an open discussion instead.
+
 ## Where It Falls Down
 **On your own**
 - **Only One Opinion.** Six perspectives from one person is still one set of opinions.
@@ -69,6 +74,7 @@ With a group:
 - **[Evaporating Cloud](../evaporating-cloud/)** when two actions conflict
 - **[Critical Thinking](../critical-thinking/)** when one claim needs testing
 - **[Systems Thinking](../systems-thinking/)** when the problem keeps coming back
+- **[Strategy Kernel](../strategy-kernel/)** when you have a goal and no approach
 
 ## What's in Here
 - `SKILL.md` - the workflow the model follows, the questions for each hat, the order of the hats by purpose, and how to run or plan a group session

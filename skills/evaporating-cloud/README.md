@@ -29,16 +29,27 @@ Behind each position is a need, and both needs serve a shared objective. The lin
 
 **Trigger phrases:** "evaporating cloud", "conflict cloud", "dilemma", "stuck between two options", "either/or", "win-win"
 
+## When Not to Use It
+- **You can do both.** Then there is no conflict, only which to do first.
+- **The choice is cheap to undo.** Pick one and see what happens.
+
 ## How It Works
 The skill walks through:
 1. **Define the conflict:** the opposing wants or actions.
-2. **Identify the underlying needs:** what necessary condition does each action satisfy?
+2. **Identify the underlying needs:** what necessary condition does each action satisfy? If one action has no real need behind it, there is no conflict, and the other action can probably go ahead.
 3. **Find the shared objective:** what goal do both sides share?
 4. **Draw the diagram:** visualise the conflict.
 5. **Surface and challenge the assumptions:** which one can be made false?
 6. **Test the injection:** what could it break?
 
 The skill doesn't do the thinking for you; instead, it checks the logic and asks the next question.
+
+## Where It Falls Down
+- **One person working on their own.**
+
+## Related
+- **[Systems Thinking](../systems-thinking/)** when the problem keeps coming back, with no clear either/or
+- **[Critical Thinking](../critical-thinking/)** when one claim needs testing
 
 ## What's In Here
 - `SKILL.md`: the workflow the model follows

@@ -33,6 +33,12 @@ Consider this skill when you're dealing with:
 
 **Trigger phrases:** "systems thinking", "systemic", "feedback loops", "unintended consequences", "root cause", "interconnected"
 
+## When Not to Use It
+Not every problem is systemic. Sometimes the printer is just jammed.
+
+- **It happened once, you know the cause, and the fix is cheap.** Fix it. If it comes back, so should you.
+- **The plan is small and easy to undo.** Try it and watch what happens. You'll learn more than you would from a diagram.
+
 ## The Tools
 ### Questions of a Systems Thinker
 The main tool. Instead of overwhelming you with a framework, it offers one question at a time:
@@ -71,6 +77,15 @@ The goal is discovery together, not advice from on high. You understand your sit
 Quick fixes feel productive. They're fast. They're visible. And they usually make the underlying problem worse.
 
 Systems Thinking takes longer. It means admitting you don't fully understand the situation yet. But it's how you find changes that actually stick.
+
+## Where It Falls Down
+- **It's a hypothesis.** A Causal Loop Diagram doesn't promise truth. It is a best current understanding.
+- **It's one view of the system.** You can only map what you can see. People in other roles see other parts of it.
+
+## Related
+- **[Evaporating Cloud](../evaporating-cloud/)** when two actions conflict
+- **[Critical Thinking](../critical-thinking/)** when one claim needs testing
+- **[Strategy Kernel](../strategy-kernel/)** when you have a goal and no approach
 
 ## What's In Here
 - `SKILL.md` - the workflow the model follows

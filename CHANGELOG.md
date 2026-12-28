@@ -1,6 +1,10 @@
 # Changelog
 Notable changes to this project, following [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.2] - 2026-12-23
+### Changed
+- Every skill now checks the fit in its first step. It says once when the method is more than the problem needs, names a better option, and lets the user decide.
+
 ## [0.3.1] - 2026-12-23
 ### Added
 - Strategy Kernel skill (early draft): finds the real challenge, then builds a strategy to deal with it, using Richard Rumelt's diagnosis, guiding policy and coherent actions. Ends with the strategy on one page.

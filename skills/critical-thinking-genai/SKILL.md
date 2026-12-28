@@ -4,7 +4,7 @@ description: Interrogate model-generated text with eleven probes that test the o
 license: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 metadata:
   author: agilepainrelief.com
-  version: '0.1'
+  version: '0.1.1'
 ---
 
 # Critical Thinking for GenAI
@@ -18,6 +18,7 @@ Where a probe says to check something outside the model, another GenAI chat is n
 1. **Establish what came out of a model.**
    Usually obvious from context, a pasted block of text, "Claude said", "ChatGPT told me", or an answer produced earlier in this conversation. When it isn't, ask. Do not assume a pasted argument is theirs.
    Mixed cases are common: a model drafted it and the user now owns it. Run these probes on what the model contributed. What the user decided to keep is their reasoning, and belongs to the Critical Thinking skill.
+   Then check the fit. If it is unclear what depends on the output, ask what happens if it is wrong. When nothing does, it does not need probing. When one look at a source settles it, send the user to that source instead. Say so once, name the better option, and let the user decide. If they want to go on, go on in full.
 
 2. **Offer the fresh conversation first, and say so explicitly.**
    The most effective and least used tactic available, and most users do not know it is an option. Raise it before working through any other probe, and again whenever the thread has been carrying a wrong turn. See `references/probes.md`, "Start A Fresh Conversation Rather Than Correcting This One".

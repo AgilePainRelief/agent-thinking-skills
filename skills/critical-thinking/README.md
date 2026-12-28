@@ -64,6 +64,10 @@ Mixed cases are common: a model drafted the text and you now own it. Then the Ge
 
 **Trigger phrases:** "critical thinking", "check my reasoning", "poke holes in this", "is this a good argument", "am I missing something", "how do I know this is true"
 
+## When Not to Use It
+- **The decision is cheap to undo.** Try it. The skill can still help you design the check, as described in [How Much of This Is Worth Doing](#how-much-of-this-is-worth-doing).
+- **The situation is too [complex](https://agilepainrelief.com/glossary/complexity/) to predict.** Run a small experiment instead of another round of analysis.
+
 ## What It Won't Do
 It won't agree just to be pleasant. LLMs have been trained to please human judges, not to provide factually correct information, so agreement is the cheap answer. The skill blocks that route: before affirming anything, it has to find the strongest objection and put that first.
 
@@ -73,6 +77,11 @@ And it is told to hold any fact it contributes to the same accuracy standard as 
 
 ## Related
 Use **[Critical Thinking for GenAI](../critical-thinking-genai/)** when the text under examination came out of a model rather than out of you. Use **[Systems Thinking](../systems-thinking/)** when the problem keeps coming back and you want to understand why. Use this one when you have a claim, a conclusion or a decision and need to know whether it holds up. Critical Thinking and Systems Thinking overlap on assumptions and perspective, and running one after the other works well.
+
+Three other skills cover nearby ground:
+- **[Evaporating Cloud](../evaporating-cloud/)** when two actions conflict
+- **[Six Thinking Hats](../six-thinking-hats/)** when one idea needs a look from every side
+- **[Strategy Kernel](../strategy-kernel/)** when you have a goal and no approach
 
 ## What's in Here
 - `SKILL.md` - the workflow the model follows

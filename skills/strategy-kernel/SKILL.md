@@ -4,7 +4,7 @@ description: Find the real challenge and build a strategy to deal with it, using
 license: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 metadata:
   author: agilepainrelief.com
-  version: '0.1'
+  version: '0.1.1'
 ---
 
 # Strategy Kernel
@@ -22,6 +22,10 @@ A strategy is an argument: the facts lead to a diagnosis, the diagnosis to a gui
    - **A strategy already written down, and the situation has moved** - go to **When the Situation Changes** in `references/briefing.md`.
 
    Offer a handoff when another skill fits better: a problem that keeps coming back for unclear reasons belongs to **Systems Thinking**; two actions that cannot both be taken belong to **Evaporating Cloud**; a single claim to test belongs to **Critical Thinking**; one idea or decision to look at from every side belongs to **Six Thinking Hats**. Return here with what was learned.
+
+   Warn when a strategy is not what is missing:
+   - **The user can state the challenge, the approach and what it rules out** - the strategy exists, and only the tasks are missing. Suggest writing the task list, unless the user wants the strategy checked or explained to others.
+   - **One choice that is cheap to undo** - suggest trying it and seeing what happens.
 
 2. **Diagnosis: what is going on here?**
    Ask for the facts first, then which two or three matter most, then what they add up to. The user names the challenge in one or two sentences.

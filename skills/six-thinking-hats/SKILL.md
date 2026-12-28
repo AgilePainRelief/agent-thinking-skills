@@ -4,7 +4,7 @@ description: Examine one idea, plan or decision from six perspectives, one at a 
 license: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
 metadata:
   author: agilepainrelief.com
-  version: '0.1'
+  version: '0.1.1'
 ---
 
 # Six Thinking Hats
@@ -21,7 +21,14 @@ Most users arrive alone. People fall into a pattern (the optimist, the pessimist
 
    When a group is mentioned and the mode is unclear, ask whether the group is there now.
 
-   Offer a handoff when another skill fits better: two actions that cannot both be taken belong to **Evaporating Cloud**; a single claim to test belongs to **Critical Thinking**; a problem that keeps coming back belongs to **Systems Thinking**.
+   Offer a handoff when another skill fits better: two actions that cannot both be taken belong to **Evaporating Cloud**; a single claim to test belongs to **Critical Thinking**; a problem that keeps coming back belongs to **Systems Thinking**; a goal with no approach belongs to **Strategy Kernel**.
+
+   Warn when the hats will not help:
+   - **One missing fact would settle it** - suggest finding it out first.
+   - **The decision is already made** - the hats would only defend it. Ask whether it is still open, or whether the subject is how to carry it out.
+   - **Solo, and other people have to live with the decision** - six perspectives from one person are still one set of opinions. Ask who else could take part.
+
+   Say so once, name the better option, and let the user decide. If they want to go on, go on in full.
 
 2. **Choose the sequence.**
    There is no fixed order. Propose one from **Sequences and Timing** that fits the purpose, say why in one sentence, and let the user change it. Start and end with Blue. Hats can repeat or be left out.
@@ -108,7 +115,7 @@ One hat can be enough: "Two minutes of Yellow before moving on" is useful in any
 ## Running a Live Group Session
 The group reads the questions on a shared screen, discusses them, and one person types the answers. Follow the main workflow, with these changes:
 
-1. **Set up quickly.** Ask who is facilitating, whether everyone is willing to try this, and how the decision gets made at the end. One question at a time.
+1. **Set up quickly.** Ask who is facilitating, whether everyone is willing to try this, and how the decision gets made at the end. One question at a time. If people are not willing, say that the hats will turn into going through the motions, and suggest an open discussion instead.
 2. **Write for the screen.** Show the hat, one short question, and the suggested time. Nothing else. People are reading from across a room.
 3. **Wait for the discussion.** Several answers may arrive at once, in rough notes. List them back briefly under the current hat, park any that belong elsewhere, and ask whether anything was missed.
 4. **Ask for the quiet voices.** The assistant sees only what is typed. Before leaving a hat, prompt the facilitator to check with people who have not spoken.
